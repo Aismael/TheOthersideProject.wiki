@@ -85,23 +85,29 @@
 
 ***
 
- * @param Heal One Command
- * @desc Text to display for Heal One Command.
- * @default Heal One
- *
- * @param Heal All Command
- * @desc Text to display for Heal All Command.
- * @default Heal All
- *
- * @param Exit Command
- * @desc Text to display for Exit Command.
- * @default Exit
- *
- * @param Text Alignment
- * @desc How to align the text for the command window.
- * left     center     right
- * @default center
- *
+ * Heal One Command
+   * Text to display for Heal One Command.
+   * default Heal One
+
+***
+
+ * Heal All Command
+   * Text to display for Heal All Command.
+   * default Heal All
+
+***
+
+ * Exit Command
+   * Text to display for Exit Command.
+   * default Exit
+
+***
+
+ * Text Alignment
+   * How to align the text for the command window. left     center     right
+   * default center
+
+***
 
 ##**Plugin Command:**
  * OpenHospital       
