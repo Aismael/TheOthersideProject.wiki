@@ -8,14 +8,15 @@
  
 ***
 
- - param HP Price
- - desc Needed money for each missing HP point.
- - default 10
+ * HP Price  
+   * Needed money for each missing HP point.
+   * default 10  
+
 ***
 
- * @param MP Price
- * @desc Needed money for each missing MP point.
- * @default 20
+ * MP Price
+   * Needed money for each missing MP point.
+   * default 20
  *
  * @param State Price
  * @desc Needed money for removing each state.
