@@ -37,18 +37,24 @@
  
 ***
 
- * @param Nurse Name
- * @desc Nurse Name, uses for displaying message.
- * @default Loli
- *
- * @param Nurse Message
- * @desc Nurse Greeting Message
- * @default Hello,\nHow can I halp you?
- *
- * @param Heal One Help
- * @desc Text to display on Help Window for Heal One command.
- * @default Heals members individually.
- *
+ * Nurse Name
+   * Nurse Name, uses for displaying message.
+   * default Loli
+ 
+***
+
+ * Nurse Message
+   * Nurse Greeting Message
+   * default Hello,\nHow can I halp you?
+
+***
+
+ * Heal One Help
+   * Text to display on Help Window for Heal One command.
+   * default Heals members individually.
+ 
+***
+
  * @param Heal All Help (Treat)
  * @desc Text to display on Help Window for Heal All command if
  * someone needs treatment.
