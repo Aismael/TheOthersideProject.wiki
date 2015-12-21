@@ -70,17 +70,21 @@
  * Exit Help
    * Text to display on Help Window for Exit command.
    * default Go out.
- *
- * @param Actor Help (Treat)
- * @desc Text to display on Help Window for actor selection if needs
- * treatment.
- * @default %1 needs treatment.
- *
- * @param Actor Help (Healthy)
- * @desc Text to display on Help Window for actor selection if
- * is healthy.
- * @default %1 is healthy.
- *
+
+***
+
+ * Actor Help (Treat)
+   * Text to display on Help Window for actor selection if needs treatment.
+   * default %1 needs treatment.
+
+***
+
+ * Actor Help (Healthy)
+   * Text to display on Help Window for actor selection if is healthy.
+   * default %1 is healthy.
+
+***
+
  * @param Heal One Command
  * @desc Text to display for Heal One Command.
  * @default Heal One
