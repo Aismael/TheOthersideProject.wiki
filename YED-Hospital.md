@@ -61,14 +61,15 @@
  
 ***
 
- * @param Heal All Help (Healthy)
- * @desc Text to display on Help Window for Heal All command if the
- * party is healthy.
- * @default All members are healthy.
- *
- * @param Exit Help
- * @desc Text to display on Help Window for Exit command.
- * @default Go out.
+ * Heal All Help (Healthy)
+   * Text to display on Help Window for Heal All command if the party is healthy.
+   * default All members are healthy.
+ 
+***
+
+ * Exit Help
+   * Text to display on Help Window for Exit command.
+   * default Go out.
  *
  * @param Actor Help (Treat)
  * @desc Text to display on Help Window for actor selection if needs
