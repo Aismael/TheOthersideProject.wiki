@@ -1,3 +1,3 @@
 Welcome to the TheOthersideProject wiki!
 
-[YED Commands](https://github.com/Aismael/TheOthersideProject/wiki/YED-Commands)
+[YED Commands & Parameter](https://github.com/Aismael/TheOthersideProject/wiki/YED-Commands-%26-Parameter)
