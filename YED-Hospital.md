@@ -1,6 +1,6 @@
 # Yami Engine Delta - Hospital
  
-**Parameter**
+##**Parameter**
 
 
  
@@ -102,8 +102,7 @@
  * left     center     right
  * @default center
  *
- * @help
- * The following are Plugin Commands you may use with events.
- *
- * Plugin Command:
- *   OpenHospital       Opens up the Hospital Scene from the field.
+
+##**Plugin Command:**
+ * OpenHospital       
+   * Opens up the Hospital Scene from the field.
