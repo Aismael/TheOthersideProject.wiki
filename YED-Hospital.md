@@ -55,11 +55,12 @@
  
 ***
 
- * @param Heal All Help (Treat)
- * @desc Text to display on Help Window for Heal All command if
- * someone needs treatment.
- * @default Heals all members at cost %1G.
- *
+ *  Heal All Help (Treat)
+   * Text to display on Help Window for Heal All command if someone needs treatment.
+   * default Heals all members at cost %1G.
+ 
+***
+
  * @param Heal All Help (Healthy)
  * @desc Text to display on Help Window for Heal All command if the
  * party is healthy.
