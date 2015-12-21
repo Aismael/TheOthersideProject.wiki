@@ -17,19 +17,24 @@
  * MP Price
    * Needed money for each missing MP point.
    * default 20
- *
- * @param State Price
- * @desc Needed money for removing each state.
- * @default 100
- *
- * @param [Visual Setting]
- * @default
- *
- * @param Nurse Face
- * @desc Nurse Face in Hospital Scene.
- * Faceset, Index
- * @default People4, 1
- *
+
+
+***
+
+ * State Price
+   * Needed money for removing each state.
+   * default 100
+
+***
+
+>  [Visual Setting]
+ 
+ * Nurse Face
+   * Nurse Face in Hospital Scene. Faceset, Index
+   * default People4, 1
+ 
+***
+
  * @param Nurse Name
  * @desc Nurse Name, uses for displaying message.
  * @default Loli
