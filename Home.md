@@ -1,3 +1,3 @@
 Welcome to the TheOthersideProject wiki!
 
-First YEP Addons 
+[YEP Commands](https://github.com/Aismael/TheOthersideProject/wiki/YEP-Commands)
