@@ -6,10 +6,13 @@
  
 > [Default Price]
  
- * @param HP Price
- * @desc Needed money for each missing HP point.
- * @default 10
- 
+***
+
+ - param HP Price
+ - desc Needed money for each missing HP point.
+ - default 10
+***
+
  * @param MP Price
  * @desc Needed money for each missing MP point.
  * @default 20
