@@ -3,8 +3,8 @@
 **Parameter**
 
 
- * @param [Default Price]
- - @default
+ 
+> [Default Price]
  
  * @param HP Price
  * @desc Needed money for each missing HP point.
