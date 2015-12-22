@@ -1,1 +1,1 @@
-# Yami Engine Delta -
+# Yami Engine Delta - LunaBattleConfig
