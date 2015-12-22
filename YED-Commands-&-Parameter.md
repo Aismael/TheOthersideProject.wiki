@@ -4,4 +4,5 @@
 * [YED Retain States On Death](https://github.com/Aismael/TheOthersideProject/wiki/YED-Retain States On Death)  
 * [YED Tilemap](https://github.com/Aismael/TheOthersideProject/wiki/YED-Tilemap)  
 * [YED Transfer and Steal States](https://github.com/Aismael/TheOthersideProject/wiki/YED-Transfer and Steal States) 
-* [YED Word Wrap](https://github.com/Aismael/TheOthersideProject/wiki/YED-Word Wrap)   
+* [YED Word Wrap](https://github.com/Aismael/TheOthersideProject/wiki/YED-Word Wrap)
+* [YED Auto Passive States](https://github.com/Aismael/TheOthersideProject/wiki/YED-Auto Passive States)      
