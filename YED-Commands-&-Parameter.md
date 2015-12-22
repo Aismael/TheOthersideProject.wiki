@@ -3,4 +3,5 @@
 * [YED LunaBattleConfig](https://github.com/Aismael/TheOthersideProject/wiki/YED-LunaBattleConfig)  
 * [YED Retain States On Death](https://github.com/Aismael/TheOthersideProject/wiki/YED-Retain States On Death)  
 * [YED Tilemap](https://github.com/Aismael/TheOthersideProject/wiki/YED-Tilemap)  
-* [YED Transfer and Steal States](https://github.com/Aismael/TheOthersideProject/wiki/YED-Transfer and Steal States)  
+* [YED Transfer and Steal States](https://github.com/Aismael/TheOthersideProject/wiki/YED-Transfer and Steal States) 
+* [YED Word Wrap](https://github.com/Aismael/TheOthersideProject/wiki/YED-Word Wrap)   
