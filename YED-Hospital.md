@@ -1,4 +1,6 @@
 # Yami Engine Delta - Hospital
+
+Provides hospital feature, where party spend their money for recovery.
  
 ##**Parameter**
 
